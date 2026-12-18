@@ -1,0 +1,23 @@
+# Kamil Wałdoch (SoftArm)
+
+> Tech Lead i architekt oprogramowania z Gdyni, 16 lat w projektach IT (fintech, cybersecurity, lotnictwo). Pomagam właścicielom firm zdecydować, czy produkt jest gotowy do uruchomienia, gdzie są słabe punkty i ile będzie kosztować utrzymanie. Własna działalność: SoftArm. Strona dostępna po polsku i angielsku.
+
+## Strony
+
+- [Strona główna (PL)](https://softarm.pl/): kim jestem, wybrane projekty, jak pracuję, współpraca, kontakt
+- [Home (EN)](https://softarm.pl/en/): the same in English
+
+## Teksty
+
+- [Wszyscy używali AI, a projekty i tak się opóźniały](https://softarm.pl/teksty/ai-nie-przyspieszylo-projektow/): audyt działu IT pokazał, że AI przyspieszyło pisanie kodu, ale nie projekty. Raporty DORA i badanie NBER
+- [Rynek wycenił dług techniczny kodu z AI](https://softarm.pl/teksty/rynek-wycenil-dlug-ai/): notatka z GITEX AI w Berlinie o rynku sprzątania po kodzie z AI
+- [Moduł płatności był jedną z ostatnich funkcji](https://softarm.pl/teksty/platnosci-na-koncu/): aplikacja z tysiącami użytkowników i mało płacących, zamknięta przez klienta
+- [Everyone used AI, and projects were still late](https://softarm.pl/en/writing/ai-didnt-speed-up-projects/): English version
+- [The market has priced in AI's technical debt](https://softarm.pl/en/writing/market-priced-ai-debt/): English version
+- [The payments module was one of the last features](https://softarm.pl/en/writing/payments-last/): English version
+
+## Profile
+
+- [LinkedIn](https://linkedin.com/in/kamil-waldoch)
+- [RSS (PL)](https://softarm.pl/teksty/rss.xml)
+- [RSS (EN)](https://softarm.pl/en/writing/rss.xml)
