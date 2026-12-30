@@ -12,7 +12,7 @@ export const aplikacjaZAi = {
   hero: {
     eyebrow: "Budujesz sam, z AI",
     title: "U mnie działa. Czy mogę wpuścić ludzi?",
-    lead: "To zależy głównie od tego, kto widzi czyje dane, gdzie leżą klucze i czy odtworzysz bazę po awarii. Sprawdzę to i powiem: teraz, po poprawkach albo jeszcze nie. Budujesz dalej sam, ja prowadzę Cię do produkcji.",
+    lead: "To zależy głównie od tego, kto widzi czyje dane, gdzie leżą klucze i czy odtworzysz bazę po awarii. Budujesz dalej sam, ja prowadzę Cię do produkcji.",
     ctaPrimary: "Opisz swoją aplikację",
     ctaSecondary: "Najpierw sprawdzę sam",
   },
