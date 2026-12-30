@@ -144,7 +144,7 @@ export const pl = {
     items: [
       { title: "Masz działający prototyp i chcesz go uruchomić.", body: "Także zbudowany z AI. Sprawdzam kod, architekturę, bezpieczeństwo i wdrożenie. Dostajesz listę blokerów z priorytetami i szacunkiem kosztów, pisaną dla właściciela, nie dla programisty.", href: "/aplikacja-z-ai/", more: "Buduję sam, z AI" },
       { title: "Produkt zaraz trafi do klientów albo do audytu.", body: "Mówię, co może się wysypać, co zagraża sprzedaży i co poprawić najpierw." },
-      { title: "Projekt potrzebuje prowadzenia technicznego.", body: "Ustawiam architekturę i standardy, prowadzę zespół, także gdy dużą część kodu pisze AI. Pilnuję, żeby koszt utrzymania był znany, zanim system urośnie." },
+      { title: "Projekt potrzebuje prowadzenia technicznego.", body: "Ustawiam architekturę i standardy, prowadzę zespół, także gdy dużą część kodu pisze AI. Pilnuję, żeby koszt utrzymania był znany, zanim system urośnie.", href: "/zanim-zlecisz-software/", more: "Płacę za budowę" },
     ],
     cta: "Porozmawiajmy",
   },

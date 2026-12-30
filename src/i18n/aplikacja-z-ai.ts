@@ -6,6 +6,7 @@ export const aplikacjaZAi = {
     title: "Aplikacja zbudowana z AI: czy można ją wypuścić? · Kamil Wałdoch",
     description:
       "Budujesz sam w Lovable, Cursorze albo Claude Code i nie wiesz, czy możesz wpuścić ludzi? Trzy rzeczy do sprawdzenia w domu i pomoc kogoś, kto poprowadzi Cię do produkcji.",
+    serviceName: "Przegląd i prowadzenie aplikacji zbudowanej z AI",
     ogEyebrow: "Aplikacja zbudowana z AI",
     ogTitle: "U mnie działa. Czy mogę wpuścić ludzi?",
   },
