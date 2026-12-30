@@ -5,7 +5,7 @@ export const aplikacjaZAi = {
   meta: {
     title: "Aplikacja zbudowana z AI: czy można ją wypuścić? · Kamil Wałdoch",
     description:
-      "Budujesz sam w Lovable, Cursorze albo Claude Code i nie wiesz, czy możesz wpuścić ludzi? Cztery rzeczy do sprawdzenia w domu i pomoc kogoś, kto poprowadzi Cię do produkcji.",
+      "Budujesz sam w Lovable, Cursorze albo Claude Code i nie wiesz, czy możesz wpuścić ludzi? Trzy rzeczy do sprawdzenia w domu i pomoc kogoś, kto poprowadzi Cię do produkcji.",
     ogEyebrow: "Aplikacja zbudowana z AI",
     ogTitle: "U mnie działa. Czy mogę wpuścić ludzi?",
   },
@@ -18,7 +18,7 @@ export const aplikacjaZAi = {
   },
   check: {
     eyebrow: "Do zrobienia w domu",
-    title: "Cztery rzeczy, które sprawdzisz sam",
+    title: "Trzy rzeczy, które sprawdzisz sam",
     lead: "Rób to tylko na własnej aplikacji i na danych testowych.",
     badLabel: "Zatrzymaj się, jeśli",
     items: [
@@ -26,11 +26,6 @@ export const aplikacjaZAi = {
         title: "Dwa konta",
         body: "Załóż dwa konta. Na pierwszym dodaj zamówienie, notatkę, cokolwiek. Skopiuj adres tej strony i otwórz go na drugim koncie.",
         bad: "drugie konto widzi dane pierwszego.",
-      },
-      {
-        title: "Klucze",
-        body: "Otwórz aplikację w przeglądarce, włącz narzędzia deweloperskie i przeszukaj pliki strony. Szukaj kluczy tajnych, np. sk_live_ (Stripe) albo sb_secret_ (Supabase). Klucze publiczne mogą tam być.",
-        bad: "znajdziesz klucz tajny. Unieważnij go i wygeneruj nowy, samo usunięcie z kodu nie wystarczy.",
       },
       {
         title: "Kopia bazy",
@@ -95,7 +90,7 @@ export const aplikacjaZAi = {
     ],
   },
   contact: {
-    lead: "Napisz w dwóch zdaniach, co budujesz i w czym. Jeśli któreś z czterech sprawdzeń wyszło źle, napisz które.",
+    lead: "Napisz w dwóch zdaniach, co budujesz i w czym. Jeśli któreś z trzech sprawdzeń wyszło źle, napisz które.",
     subject: "Aplikacja z AI: nowa wiadomość ze strony softarm.pl",
   },
 };
