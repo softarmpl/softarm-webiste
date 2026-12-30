@@ -140,8 +140,9 @@ export const pl = {
     eyebrow: "Współpraca",
     title: "Zanim wydasz więcej na wdrożenie",
     lead: "Odpowiem na trzy pytania: czy aplikacja nadaje się na produkcję, jakie są zagrożenia i ile będzie kosztować utrzymanie.",
+    // href i more są opcjonalne: link do podstrony rozwijającej dany punkt
     items: [
-      { title: "Masz działający prototyp i chcesz go uruchomić.", body: "Także zbudowany z AI. Sprawdzam kod, architekturę, bezpieczeństwo i wdrożenie. Dostajesz listę blokerów z priorytetami i szacunkiem kosztów, pisaną dla właściciela, nie dla programisty." },
+      { title: "Masz działający prototyp i chcesz go uruchomić.", body: "Także zbudowany z AI. Sprawdzam kod, architekturę, bezpieczeństwo i wdrożenie. Dostajesz listę blokerów z priorytetami i szacunkiem kosztów, pisaną dla właściciela, nie dla programisty.", href: "/aplikacja-z-ai/", more: "Buduję sam, z AI" },
       { title: "Produkt zaraz trafi do klientów albo do audytu.", body: "Mówię, co może się wysypać, co zagraża sprzedaży i co poprawić najpierw." },
       { title: "Projekt potrzebuje prowadzenia technicznego.", body: "Ustawiam architekturę i standardy, prowadzę zespół, także gdy dużą część kodu pisze AI. Pilnuję, żeby koszt utrzymania był znany, zanim system urośnie." },
     ],

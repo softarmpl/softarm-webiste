@@ -1,9 +1,15 @@
 ---
 import Dotted from "./Dotted.astro";
 import { dicts, SITE, type Lang } from "../i18n";
-interface Props { lang: Lang }
+interface Props {
+  lang: Lang;
+  /** Podstrony mogą podmienić wstęp i temat maila (widać wtedy, skąd przyszła wiadomość). */
+  lead?: string;
+  subject?: string;
+}
 const d = dicts[Astro.props.lang];
 const t = d.contact;
+const { lead = t.lead, subject = t.form.subject } = Astro.props;
 ---
 <section id="contact" class="cta">
   <div class="wrap">
@@ -13,7 +19,7 @@ const t = d.contact;
     </header>
     <div class="cta-block" data-reveal-group>
       <div class="cta-direct">
-        <p class="cta-lead">{t.lead}</p>
+        <p class="cta-lead">{lead}</p>
         <!-- Główna droga to formularz ("Wyślij"). Mail jako spokojny wiersz dla tych, którzy wolą własną skrzynkę.
              LinkedIn tylko w stopce, żeby nie konkurował z formularzem. -->
         <!-- Adres składany w przeglądarce (ochrona przed botami). Bez JS wiersz zostaje ukryty, jest formularz. -->
@@ -33,7 +39,7 @@ const t = d.contact;
         data-error={t.form.error}
       >
         <input type="hidden" name="access_key" value="648bd1f4-c027-43d2-a56f-1301e439d1f7" />
-        <input type="hidden" name="subject" value={t.form.subject} />
+        <input type="hidden" name="subject" value={subject} />
         <input type="hidden" name="from_name" value="softarm.pl" />
         <input type="checkbox" name="botcheck" class="cta-hp" tabindex="-1" autocomplete="off" />
 

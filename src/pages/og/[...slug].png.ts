@@ -7,6 +7,7 @@ import { createRequire } from "node:module";
 import satori from "satori";
 import sharp from "sharp";
 import { dicts, type Lang } from "../../i18n";
+import { aplikacjaZAi } from "../../i18n/aplikacja-z-ai";
 
 const require = createRequire(import.meta.url);
 const font = (pkg: string, file: string) => readFile(require.resolve(`@fontsource/${pkg}/files/${file}`));
@@ -39,7 +40,11 @@ export const getStaticPaths: GetStaticPaths = async () => {
     params: { slug: `${p.data.lang}/${p.data.slug}` },
     props: { eyebrow: dicts[p.data.lang].writing.title, title: p.data.title } satisfies Card,
   }));
-  return [...home, ...articles];
+  const landing = {
+    params: { slug: "pl/aplikacja-z-ai" },
+    props: { eyebrow: aplikacjaZAi.meta.ogEyebrow, title: aplikacjaZAi.meta.ogTitle } satisfies Card,
+  };
+  return [...home, landing, ...articles];
 };
 
 const h = (type: string, style: Record<string, unknown>, children?: unknown) => ({ type, props: { style, children } });

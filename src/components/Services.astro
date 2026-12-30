@@ -20,6 +20,7 @@ const t = dicts[Astro.props.lang].services;
             <div>
               <h3 class="svc-h">{i.title}</h3>
               <p class="svc-body">{i.body}</p>
+              {i.href && <a class="link svc-more" href={i.href}>{i.more} →</a>}
             </div>
           </li>
         ))}
@@ -56,6 +57,7 @@ const t = dicts[Astro.props.lang].services;
   }
   .svc-h { font-size: var(--fs-heading); margin-bottom: var(--space-3); text-wrap: balance; }
   .svc-body { color: var(--ink-muted); max-width: 52ch; }
+  .svc-more { display: inline-block; margin-top: var(--space-3); }
   @media (max-width: 860px) {
     .svc-block { grid-template-columns: 1fr; }
     .svc-head { position: static; }
